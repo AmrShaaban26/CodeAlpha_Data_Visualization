@@ -99,7 +99,7 @@ CodeAlpha_Data_Visualization/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/CodeAlpha_Data_Visualization.git
+   git clone https://github.com/AmrShaaban26/CodeAlpha_Data_Visualization.git
    cd CodeAlpha_Data_Visualization
    ```
 
